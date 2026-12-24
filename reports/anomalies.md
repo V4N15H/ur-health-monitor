@@ -1,0 +1,51 @@
+# Аномалии и расхождения
+
+## Скачки год к году более 40% (Удмуртия)
+- MORT.RESP: 2019=37.7 → 2020=60.8 (+61.3%)
+- MORT.INJURY: 2023=131.3 → 2024=217.4 (+65.6%)
+
+## Расхождения между источниками (один год, разные выпуски)
+- ключей с разными значениями: 476
+  - DEM.BIRTH / PFO / 2016: 12.80 … 12.90
+  - DEM.CHILD17 / SYUMSI / 2015: 0.90 … 1.00
+  - DEM.CHILD17 / VAVOZH / 2015: 0.70 … 0.80
+  - DEM.DEATH_WA / ALNASH / 2015: 7.40 … 7.70
+  - DEM.DEATH_WA / BALEZINO / 2015: 8.80 … 9.10
+  - DEM.DEATH_WA / DEBESY / 2015: 8.40 … 8.60
+  - DEM.DEATH_WA / GLAZOV / 2015: 5.80 … 6.00
+  - DEM.DEATH_WA / GLAZOVSKY / 2015: 8.50 … 9.00
+  - DEM.DEATH_WA / GRAKHOVO / 2015: 7.60 … 8.00
+  - DEM.DEATH_WA / IGRA / 2015: 9.30 … 9.60
+  - DEM.DEATH_WA / KAMBARKA / 2015: 11.30 … 11.60
+  - DEM.DEATH_WA / KARAKULINO / 2015: 8.70 … 9.10
+  - DEM.DEATH_WA / KEZ / 2015: 8.30 … 8.70
+  - DEM.DEATH_WA / KIYASOVO / 2015: 8.40 … 8.70
+  - DEM.DEATH_WA / KIZNER / 2015: 8.10 … 8.30
+  - DEM.DEATH_WA / KRASNOGORSKOE / 2015: 10.30 … 10.90
+  - DEM.DEATH_WA / MALAYA_PURGA / 2015: 8.20 … 8.30
+  - DEM.DEATH_WA / MOZHGINSKY / 2015: 6.30 … 6.50
+  - DEM.DEATH_WA / SARAPUL / 2015: 5.80 … 5.90
+  - DEM.DEATH_WA / SARAPULSKY / 2015: 6.50 … 6.70
+  - DEM.DEATH_WA / SELTY / 2015: 9.40 … 9.80
+  - DEM.DEATH_WA / SHARKAN / 2015: 7.40 … 7.70
+  - DEM.DEATH_WA / SYUMSI / 2015: 11.00 … 11.40
+  - DEM.DEATH_WA / UDM / 2023: 6.10 … 6.40
+  - DEM.DEATH_WA / UVINSKY / 2015: 6.80 … 7.00
+  - DEM.DEATH_WA / VAVOZH / 2015: 7.20 … 7.40
+  - DEM.DEATH_WA / VOTKINSK / 2015: 5.60 … 5.70
+  - DEM.DEATH_WA / VOTKINSKY / 2015: 6.00 … 6.20
+  - DEM.DEATH_WA / YAKSHUR / 2015: 9.00 … 9.30
+  - DEM.DEATH_WA / YARSKY / 2015: 11.20 … 11.60
+  - DEM.DEATH_WA / YUKAMEN / 2015: 6.80 … 7.10
+  - DEM.MATERNAL / RF / 2023: 13.30 … 13.40
+  - DEM.NATURAL / PFO / 2016: -0.80 … -0.70
+  - DEM.NATURAL / PFO / 2022: -5.40 … 5.40
+  - DEM.NATURAL / RF / 2015: 0.20 … 0.30
+  - DEM.NATURAL / RF / 2016: -0.01 … 0.00
+  - DEM.PERINATAL / GLAZOV / 2015: 8.50 … 8.51
+  - DEM.PERINATAL / IZHEVSK / 2015: 7.90 … 7.93
+  - DEM.PERINATAL / MOZHGA / 2015: 9.70 … 9.71
+  - DEM.PERINATAL / PFO / 2015: 8.20 … 8.80
+
+## Предварительные данные 2024
+- выпуск 2024 г. содержит пометку «*по предварительным данным»; значения 2024 г. могут быть уточнены.

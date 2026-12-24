@@ -1,0 +1,1766 @@
+{
+ "2C_2020.docx": [
+  {
+   "indicator": "DEM.BIRTH",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 9.7,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.BIRTH",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 9.7,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.BIRTH",
+   "territory": "IZHEVSK",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 10.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.BIRTH",
+   "territory": "IZHEVSK",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 9.7,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.BIRTH",
+   "territory": "KIZNER",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 12.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.BIRTH",
+   "territory": "KIZNER",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 12.8,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 11.9,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 14.1,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH",
+   "territory": "IZHEVSK",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 10.7,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH",
+   "territory": "IZHEVSK",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 13.2,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH",
+   "territory": "KIZNER",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 15.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH",
+   "territory": "KIZNER",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 19.3,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.NATURAL",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": -2.2,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.NATURAL",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": -4.4,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.NATURAL",
+   "territory": "IZHEVSK",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": -0.7,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.NATURAL",
+   "territory": "IZHEVSK",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": -3.5,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.NATURAL",
+   "territory": "KIZNER",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": -3.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.NATURAL",
+   "territory": "KIZNER",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": -6.5,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "wa",
+   "sex": "all",
+   "value": 5.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "wa",
+   "sex": "all",
+   "value": 5.8,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "IZHEVSK",
+   "year": 2019,
+   "age": "wa",
+   "sex": "all",
+   "value": 4.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "IZHEVSK",
+   "year": 2020,
+   "age": "wa",
+   "sex": "all",
+   "value": 4.9,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "KIZNER",
+   "year": 2019,
+   "age": "wa",
+   "sex": "all",
+   "value": 8.7,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "KIZNER",
+   "year": 2020,
+   "age": "wa",
+   "sex": "all",
+   "value": 7.5,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.INFANT",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "infant",
+   "sex": "all",
+   "value": 4.4,
+   "status": "ok",
+   "unit": "на 1000 родившихся"
+  },
+  {
+   "indicator": "DEM.INFANT",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "infant",
+   "sex": "all",
+   "value": 4.4,
+   "status": "ok",
+   "unit": "на 1000 родившихся"
+  },
+  {
+   "indicator": "DEM.INFANT",
+   "territory": "BALEZINO",
+   "year": 2019,
+   "age": "infant",
+   "sex": "all",
+   "value": 9.4,
+   "status": "ok",
+   "unit": "на 1000 родившихся"
+  },
+  {
+   "indicator": "DEM.INFANT",
+   "territory": "BALEZINO",
+   "year": 2020,
+   "age": "infant",
+   "sex": "all",
+   "value": 0.0,
+   "status": "zero",
+   "unit": "на 1000 родившихся"
+  },
+  {
+   "indicator": "DEM.CHILD17",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "ch17",
+   "sex": "all",
+   "value": 40.4,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "DEM.CHILD17",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "ch17",
+   "sex": "all",
+   "value": 41.3,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "DEM.CHILD17",
+   "territory": "SYUMSI",
+   "year": 2019,
+   "age": "ch17",
+   "sex": "all",
+   "value": 0.0,
+   "status": "zero",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "DEM.CHILD17",
+   "territory": "SYUMSI",
+   "year": 2020,
+   "age": "ch17",
+   "sex": "all",
+   "value": 34.1,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "DEM.MATERNAL",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "f",
+   "value": 20.6,
+   "status": "ok",
+   "unit": "на 100 000 живых родов"
+  },
+  {
+   "indicator": "DEM.MATERNAL",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "f",
+   "value": 13.8,
+   "status": "ok",
+   "unit": "на 100 000 живых родов"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "PFO",
+   "year": 2019,
+   "age": "wa",
+   "sex": "all",
+   "value": 5.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "PFO",
+   "year": 2020,
+   "age": "wa",
+   "sex": "all",
+   "value": null,
+   "status": "not_calculated",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 116.2,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 111.6,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "wa",
+   "sex": "all",
+   "value": 142.3,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "wa",
+   "sex": "all",
+   "value": 133.4,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "SARAPUL",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 77.2,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "SARAPUL",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 112.7,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "SARAPUL",
+   "year": 2019,
+   "age": "wa",
+   "sex": "all",
+   "value": 87.7,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "SARAPUL",
+   "year": 2020,
+   "age": "wa",
+   "sex": "all",
+   "value": 130.9,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.SUICIDE",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 27.2,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.SUICIDE",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 28.9,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.SUICIDE",
+   "territory": "SARAPUL",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 20.9,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.SUICIDE",
+   "territory": "SARAPUL",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 19.0,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.ABS",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 1748.0,
+   "status": "ok",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.ABS",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 1671.0,
+   "status": "ok",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.ABS",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "m",
+   "value": 1333.0,
+   "status": "ok",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.ABS",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "m",
+   "value": 1326.0,
+   "status": "ok",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.RATE",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 116.2,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.RATE",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 111.6,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.RATE",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "m",
+   "value": 192.4,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.RATE",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "m",
+   "value": 192.3,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.SHARE",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 9.8,
+   "status": "ok",
+   "unit": "%"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.SHARE",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 7.9,
+   "status": "ok",
+   "unit": "%"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.SHARE",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "m",
+   "value": 14.4,
+   "status": "ok",
+   "unit": "%"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.SHARE",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "m",
+   "value": 12.2,
+   "status": "ok",
+   "unit": "%"
+  },
+  {
+   "indicator": "MORT.CAUSE.CVD.RATE",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 513.2,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.CVD.RATE",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 607.0,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.CVD.RATE",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "m",
+   "value": 558.1,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.CVD.RATE",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "m",
+   "value": 663.3,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.ABS",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 0.0,
+   "status": "zero",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.ABS",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 1444.0,
+   "status": "ok",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.ABS",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "m",
+   "value": 0.0,
+   "status": "zero",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.ABS",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "m",
+   "value": 709.0,
+   "status": "ok",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.RATE",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 0.0,
+   "status": "zero",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.RATE",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 96.4,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.RATE",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "m",
+   "value": 0.0,
+   "status": "zero",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.RATE",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "m",
+   "value": 102.8,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 1889.6,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 1731.7,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "ch17",
+   "sex": "all",
+   "value": 2489.1,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "ch17",
+   "sex": "all",
+   "value": 2033.5,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "adult",
+   "sex": "all",
+   "value": 1713.6,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "adult",
+   "sex": "all",
+   "value": 1643.2,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "VAVOZH",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 1455.9,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "VAVOZH",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 1317.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 911.4,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 849.5,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "ch17",
+   "sex": "all",
+   "value": 1945.3,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "ch17",
+   "sex": "all",
+   "value": 1535.9,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "UDM",
+   "year": 2019,
+   "age": "adult",
+   "sex": "all",
+   "value": 607.8,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "UDM",
+   "year": 2020,
+   "age": "adult",
+   "sex": "all",
+   "value": 648.2,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "VAVOZH",
+   "year": 2019,
+   "age": "all",
+   "sex": "all",
+   "value": 669.8,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "VAVOZH",
+   "year": 2020,
+   "age": "all",
+   "sex": "all",
+   "value": 551.2,
+   "status": "ok",
+   "unit": "на 1000"
+  }
+ ],
+ "2C_2022.docx": [
+  {
+   "indicator": "DEM.BIRTH",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 9.6,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.BIRTH",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 8.8,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.BIRTH",
+   "territory": "IZHEVSK",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 9.7,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.BIRTH",
+   "territory": "IZHEVSK",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 8.8,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.BIRTH",
+   "territory": "KIZNER",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 10.9,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.BIRTH",
+   "territory": "KIZNER",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 8.9,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 15.6,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 12.6,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH",
+   "territory": "IZHEVSK",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 15.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH",
+   "territory": "IZHEVSK",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 11.8,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH",
+   "territory": "KIZNER",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 18.9,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH",
+   "territory": "KIZNER",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 13.9,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.NATURAL",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": -6.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.NATURAL",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": -3.8,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.NATURAL",
+   "territory": "IZHEVSK",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": -5.3,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.NATURAL",
+   "territory": "IZHEVSK",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": -3.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.NATURAL",
+   "territory": "KIZNER",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": -8.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.NATURAL",
+   "territory": "KIZNER",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": -5.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "wa",
+   "sex": "all",
+   "value": 6.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "wa",
+   "sex": "all",
+   "value": 6.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "IZHEVSK",
+   "year": 2021,
+   "age": "wa",
+   "sex": "all",
+   "value": 5.3,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "IZHEVSK",
+   "year": 2022,
+   "age": "wa",
+   "sex": "all",
+   "value": 5.0,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "KIZNER",
+   "year": 2021,
+   "age": "wa",
+   "sex": "all",
+   "value": 9.6,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "KIZNER",
+   "year": 2022,
+   "age": "wa",
+   "sex": "all",
+   "value": 7.3,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.INFANT",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "infant",
+   "sex": "all",
+   "value": 4.3,
+   "status": "ok",
+   "unit": "на 1000 родившихся"
+  },
+  {
+   "indicator": "DEM.INFANT",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "infant",
+   "sex": "all",
+   "value": 3.2,
+   "status": "ok",
+   "unit": "на 1000 родившихся"
+  },
+  {
+   "indicator": "DEM.INFANT",
+   "territory": "BALEZINO",
+   "year": 2021,
+   "age": "infant",
+   "sex": "all",
+   "value": 3.2,
+   "status": "ok",
+   "unit": "на 1000 родившихся"
+  },
+  {
+   "indicator": "DEM.INFANT",
+   "territory": "BALEZINO",
+   "year": 2022,
+   "age": "infant",
+   "sex": "all",
+   "value": 3.5,
+   "status": "ok",
+   "unit": "на 1000 родившихся"
+  },
+  {
+   "indicator": "DEM.CHILD17",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "ch17",
+   "sex": "all",
+   "value": 41.6,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "DEM.CHILD17",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "ch17",
+   "sex": "all",
+   "value": 36.3,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "DEM.CHILD17",
+   "territory": "SYUMSI",
+   "year": 2021,
+   "age": "ch17",
+   "sex": "all",
+   "value": 0.0,
+   "status": "zero",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "DEM.CHILD17",
+   "territory": "SYUMSI",
+   "year": 2022,
+   "age": "ch17",
+   "sex": "all",
+   "value": 39.8,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "DEM.MATERNAL",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "f",
+   "value": 55.8,
+   "status": "ok",
+   "unit": "на 100 000 живых родов"
+  },
+  {
+   "indicator": "DEM.MATERNAL",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "f",
+   "value": 23.5,
+   "status": "ok",
+   "unit": "на 100 000 живых родов"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "PFO",
+   "year": 2021,
+   "age": "wa",
+   "sex": "all",
+   "value": null,
+   "status": "not_calculated",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "DEM.DEATH_WA",
+   "territory": "PFO",
+   "year": 2022,
+   "age": "wa",
+   "sex": "all",
+   "value": null,
+   "status": "not_calculated",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 113.0,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 122.8,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "wa",
+   "sex": "all",
+   "value": 133.0,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "wa",
+   "sex": "all",
+   "value": 154.6,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "SARAPUL",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 120.3,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "SARAPUL",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 107.1,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "SARAPUL",
+   "year": 2021,
+   "age": "wa",
+   "sex": "all",
+   "value": 148.2,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.INJURY",
+   "territory": "SARAPUL",
+   "year": 2022,
+   "age": "wa",
+   "sex": "all",
+   "value": 112.1,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.SUICIDE",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 25.8,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.SUICIDE",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 24.1,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.SUICIDE",
+   "territory": "SARAPUL",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 30.9,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.SUICIDE",
+   "territory": "SARAPUL",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 23.2,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.ABS",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 1683.0,
+   "status": "ok",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.ABS",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 1775.0,
+   "status": "ok",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.ABS",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "m",
+   "value": 1284.0,
+   "status": "ok",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.ABS",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "m",
+   "value": 1391.0,
+   "status": "ok",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.RATE",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 113.0,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.RATE",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 122.8,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.RATE",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "m",
+   "value": 187.2,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.RATE",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "m",
+   "value": 210.1,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.SHARE",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 7.2,
+   "status": "ok",
+   "unit": "%"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.SHARE",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 9.7,
+   "status": "ok",
+   "unit": "%"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.SHARE",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "m",
+   "value": 11.0,
+   "status": "ok",
+   "unit": "%"
+  },
+  {
+   "indicator": "MORT.CAUSE.INJURY.SHARE",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "m",
+   "value": 14.2,
+   "status": "ok",
+   "unit": "%"
+  },
+  {
+   "indicator": "MORT.CAUSE.CVD.RATE",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 581.7,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.CVD.RATE",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 561.7,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.CVD.RATE",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "m",
+   "value": 612.2,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.CVD.RATE",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "m",
+   "value": 604.2,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.ABS",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 4247.0,
+   "status": "ok",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.ABS",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 971.0,
+   "status": "ok",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.ABS",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "m",
+   "value": 1812.0,
+   "status": "ok",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.ABS",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "m",
+   "value": 489.0,
+   "status": "ok",
+   "unit": "чел."
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.RATE",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 285.2,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.RATE",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 67.2,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.RATE",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "m",
+   "value": 264.2,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORT.CAUSE.COVID.RATE",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "m",
+   "value": 73.9,
+   "status": "ok",
+   "unit": "на 100 000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 1775.3,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 1846.9,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "ch17",
+   "sex": "all",
+   "value": 2256.3,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "ch17",
+   "sex": "all",
+   "value": 2280.4,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "adult",
+   "sex": "all",
+   "value": 1634.6,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "adult",
+   "sex": "all",
+   "value": 1719.3,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "VAVOZH",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 1350.8,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.GEN",
+   "territory": "VAVOZH",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 1271.5,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 909.2,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 973.5,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "ch17",
+   "sex": "all",
+   "value": 1745.6,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "ch17",
+   "sex": "all",
+   "value": 1790.3,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "UDM",
+   "year": 2021,
+   "age": "adult",
+   "sex": "all",
+   "value": 664.5,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "UDM",
+   "year": 2022,
+   "age": "adult",
+   "sex": "all",
+   "value": 733.1,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "VAVOZH",
+   "year": 2021,
+   "age": "all",
+   "sex": "all",
+   "value": 610.1,
+   "status": "ok",
+   "unit": "на 1000"
+  },
+  {
+   "indicator": "MORB.PRIM",
+   "territory": "VAVOZH",
+   "year": 2022,
+   "age": "all",
+   "sex": "all",
+   "value": 609.0,
+   "status": "ok",
+   "unit": "на 1000"
+  }
+ ]
+}

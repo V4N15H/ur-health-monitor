@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.pylibs/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Исходные сборники и восстанавливаемые артефакты ETL (не входят в репозиторий)
+data/raw/
+data/interim/
+data/geo/gadm41_RUS_2.json
+data/geo/*_osm.json
+
+# Логи и временное
+*.log
+*.tsbuildinfo
